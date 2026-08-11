@@ -1,6 +1,4 @@
-# rama-sita-character-points
 # Rama Sita Character Points
-
 This repository contains a simple Python program that demonstrates:
 - Using dictionaries to store key-value pairs
 - Taking user input
